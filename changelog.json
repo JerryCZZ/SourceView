@@ -1,0 +1,245 @@
+{
+  "versions": [
+    {
+      "version": "2.56.0",
+      "cs": [
+        "**Co je nového** přímo v rozšíření: stačí kliknout na číslo verze dole v okně rozšíření.",
+        "Po aktualizaci na novinky upozorní tečka u čísla verze.",
+        "**Chrome, Edge a Brave:** okno rozšíření upozorní, když vyjde nová verze, a nabídne její stažení."
+      ],
+      "en": [
+        "**What's new** right in the extension: just click the version number at the bottom of the extension window.",
+        "After an update, a dot next to the version number points you to the news.",
+        "**Chrome, Edge and Brave:** the extension window tells you when a new version is out and offers to download it."
+      ]
+    },
+    {
+      "version": "2.55.2",
+      "cs": [
+        "**Firefox:** rozšíření se teď aktualizuje samo. Tuhle verzi je potřeba jednou nainstalovat ručně, další už přijdou automaticky.",
+        "V Chrome, Edge a Brave se nic nemění."
+      ],
+      "en": [
+        "**Firefox:** the extension now updates itself. This version has to be installed by hand once, later ones arrive automatically.",
+        "Nothing changes in Chrome, Edge and Brave."
+      ]
+    },
+    {
+      "version": "2.55.1",
+      "cs": [
+        "U přepínače „Úseky na časové ose“ si vyberete, které úseky se na časové ose ukážou: intro, rekapitulace, závěr a upoutávka.",
+        "Nové ikony u barvy zvýraznění a u klíčů.",
+        "V angličtině se u anime místo „Intro“ píše „Opening“.",
+        "Po změně jazyka už kolem šipky Zpět nezůstává rámeček."
+      ],
+      "en": [
+        "Under the “Parts on the timeline” switch you choose which parts show on the timeline: opening, recap, ending and preview.",
+        "New icons for the accent color and for keys.",
+        "English texts now say “Opening” instead of “Intro” for anime.",
+        "After changing the language, the Back arrow no longer keeps an outline."
+      ]
+    },
+    {
+      "version": "2.55",
+      "cs": [
+        "Změny se ukazují přímo u ovládání místo nápisu nahoře: hlasitost v bublině nad posuvníkem, rychlost jako štítek vedle času, posun titulků v bublině nad titulky a místo, odkud se pokračuje, na časové ose.",
+        "Po automatickém přeskočení intra se na pár sekund ukáže tlačítko „Vrátit“.",
+        "Noční režim zvuku (N) a vyplnění obrazu (Z) krátce ukážou ikonu uprostřed obrazu.",
+        "Tečka na tlačítku titulků prozradí, že se k videu našly titulky.",
+        "Na ozubeném kolečku je vidět kvalita videa (HD, 4K, 8K).",
+        "Zkopírování odkazu se potvrdí přímo v nabídce."
+      ],
+      "en": [
+        "Changes now show right at the control instead of a notice at the top: volume in a bubble above the slider, speed as a label next to the time, subtitle shift in a bubble above the subtitles and the resume point on the timeline.",
+        "After an opening is skipped automatically, an “Undo” button shows for a few seconds.",
+        "Night audio mode (N) and fill screen (Z) briefly show an icon in the middle of the picture.",
+        "A dot on the subtitles button tells you subtitles were found for the video.",
+        "The gear shows the video quality (HD, 4K, 8K).",
+        "Copying a link is confirmed right in the menu."
+      ]
+    },
+    {
+      "version": "2.54",
+      "cs": [
+        "**Přeskakování intra u anime.** Přehrávač najde intro, závěr, rekapitulaci a upoutávku a nabídne tlačítko Přeskočit. Zapíná se zvlášť pro každý web a v Nastavení jde zapnout i automatické přeskakování.",
+        "Úseky jsou barevně vidět na časové ose.",
+        "Při posouvání šipkami ukáže bublina na časové ose, o kolik se posouvá.",
+        "V nápovědě přibyly návody, kde získat klíč pro AI překlad a Client ID pro Anime Skip."
+      ],
+      "en": [
+        "**Skipping anime openings.** The player finds the opening, ending, recap and preview and offers a Skip button. It's turned on separately for each site, and automatic skipping can be turned on in Settings.",
+        "The parts are colored on the timeline.",
+        "When you seek with the arrow keys, a bubble on the timeline shows how far you're jumping.",
+        "Help now explains where to get a key for AI translation and a Client ID for Anime Skip."
+      ]
+    },
+    {
+      "version": "2.53",
+      "cs": [
+        "SourceView je nově i pro Firefox.",
+        "Když je video uvnitř vloženého přehrávače a ještě se nezachytilo, nabídne se otevření vložené stránky v nové záložce."
+      ],
+      "en": [
+        "SourceView is now available for Firefox too.",
+        "When a video sits inside an embedded player and hasn't been captured yet, you're offered to open the embedded page in a new tab."
+      ]
+    },
+    {
+      "version": "2.52",
+      "cs": [
+        "**Diagnostika** (ikona vlevo dole v okně rozšíření): když přehrávač na nějakém webu nefunguje, zjistí proč a připraví anonymní zprávu."
+      ],
+      "en": [
+        "**Diagnostics** (icon at the bottom left of the extension window): when the player doesn't work on a site, it finds out why and prepares an anonymous report."
+      ]
+    },
+    {
+      "version": "2.51",
+      "cs": [
+        "Nový vzhled okna rozšíření.",
+        "**Nápověda** (otazník v okně rozšíření) s popisem všech funkcí.",
+        "Zmenšování dlouhých titulků jde zapnout nebo vypnout v nabídce titulků."
+      ],
+      "en": [
+        "A new look for the extension window.",
+        "**Help** (question mark in the extension window) describing every feature.",
+        "Shrinking long subtitles can be turned on or off in the subtitles menu."
+      ]
+    },
+    {
+      "version": "2.50",
+      "cs": [
+        "**Pokračovat ve sledování:** na kartě Paměť najdete rozkoukaná videa.",
+        "**Noční režim zvuku** (N) ztiší hlasité pasáže a zesílí tiché, aby byly slyšet dialogy.",
+        "**Vyplnit obraz** (Z) ořízne černé pruhy.",
+        "**Statistiky streamu** (I).",
+        "Přehrávání jde ovládat mediálními klávesami a Windows ukáže název, web a obrázek videa.",
+        "AI překlad přes Claude bere ohled na předchozí titulky, takže lépe drží jména a oslovení."
+      ],
+      "en": [
+        "**Continue watching:** the Memory tab lists videos you've started.",
+        "**Night audio mode** (N) turns loud passages down and quiet ones up so dialogue stays audible.",
+        "**Fill screen** (Z) crops black bars.",
+        "**Stream statistics** (I).",
+        "Media keys control playback, and Windows shows the title, site and a picture of the video.",
+        "AI translation with Claude takes the previous subtitles into account, so names and forms of address stay consistent."
+      ]
+    },
+    {
+      "version": "2.49",
+      "cs": [
+        "Nový vzhled stránky Záloha a obnovení."
+      ],
+      "en": [
+        "A new look for the Backup and restore page."
+      ]
+    },
+    {
+      "version": "2.48",
+      "cs": [
+        "Nastavení se otevírá přímo v okně rozšíření.",
+        "Vlastní výběr barvy s odstínem, sytostí a kódem barvy.",
+        "Do zálohy se dostanete z Nastavení."
+      ],
+      "en": [
+        "Settings open right in the extension window.",
+        "A custom color picker with hue, saturation and color code.",
+        "Backup is reached from Settings."
+      ]
+    },
+    {
+      "version": "2.47",
+      "cs": [
+        "**Nastavení** (ozubené kolo): jazyk rozhraní, barva zvýraznění a klávesová zkratka.",
+        "Když vypadne připojení, přehrávač to zkouší znovu a po připojení pokračuje.",
+        "Když se video nepodaří načíst, přehrávač řekne proč a nabídne otevření původní stránky.",
+        "Klávesové zkratky v přehrávači jsou rozdělené do skupin.",
+        "Opravy stability, zabezpečení a rychlosti."
+      ],
+      "en": [
+        "**Settings** (gear): interface language, accent color and keyboard shortcut.",
+        "When the connection drops, the player keeps retrying and continues once you're back online.",
+        "When a video can't be loaded, the player says why and offers to open the original page.",
+        "Keyboard shortcuts in the player are sorted into groups.",
+        "Stability, security and speed fixes."
+      ]
+    },
+    {
+      "version": "2.46",
+      "cs": [
+        "Blokování vyskakovacích oken už nezavírá záložky otevřené z lišty záložek."
+      ],
+      "en": [
+        "Pop-up blocking no longer closes tabs opened from the bookmarks bar."
+      ]
+    },
+    {
+      "version": "2.45",
+      "cs": [
+        "Blokování vyskakovacích oken lépe pozná odkazy, na které kliknete sami.",
+        "Tlačítka pro mazání a štítek „Blokuje pop-upy“ zůstávají červené i při jiné barvě zvýraznění.",
+        "„Pozice ve videích“ se jmenují „Uložené pozice“."
+      ],
+      "en": [
+        "Pop-up blocking better recognizes links you click yourself.",
+        "Delete buttons and the “Blocks pop-ups” label stay red with any accent color.",
+        "The memory section for video positions is now called “Saved positions”."
+      ]
+    },
+    {
+      "version": "2.44",
+      "label": {
+        "cs": "2.43 a 2.44",
+        "en": "2.43 and 2.44"
+      },
+      "cs": [
+        "Drobné úpravy vzhledu přehrávače."
+      ],
+      "en": [
+        "Small tweaks to the player's look."
+      ]
+    },
+    {
+      "version": "2.42",
+      "cs": [
+        "Delší videa se berou jako dokoukaná už během závěrečných titulků, takže se u nich nenabízí pokračování."
+      ],
+      "en": [
+        "Longer videos count as finished already during the end credits, so resuming isn't offered for them."
+      ]
+    },
+    {
+      "version": "2.41",
+      "cs": [
+        "**Barva zvýraznění:** časová osa, tlačítka a přepínače můžou mít jinou barvu než červenou."
+      ],
+      "en": [
+        "**Accent color:** the timeline, buttons and switches can use a color other than red."
+      ]
+    },
+    {
+      "version": "2.40",
+      "cs": [
+        "Nový vzhled okna rozšíření: stav rozšíření nahoře a seznam zachycených videí i s titulky.",
+        "U AI překladu je odkaz „Kde získám klíč?“.",
+        "Na kartě Weby jde nastavení každého webu rozbalit a upravit.",
+        "Ovládání přehrávače je lépe čitelné i na světlých videích."
+      ],
+      "en": [
+        "A new look for the extension window: the extension's status at the top and a list of captured videos, subtitles included.",
+        "AI translation has a “Where do I get a key?” link.",
+        "On the Sites tab, each site's settings can be expanded and edited.",
+        "Player controls are easier to read on bright videos too."
+      ]
+    },
+    {
+      "version": "2.39",
+      "cs": [
+        "Titulky ze stránky se stahují až po spuštění videa."
+      ],
+      "en": [
+        "Subtitles from the page are downloaded only after the video starts."
+      ]
+    }
+  ]
+}

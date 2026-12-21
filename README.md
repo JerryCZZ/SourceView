@@ -140,7 +140,7 @@ The **Keys and IDs** section in the extension's help (the **?** button) walks th
 
 There's no SourceView server and nothing is collected. Settings, saved positions, translations and API keys stay in your browser.
 
-The extension only talks to:
+The extension only communicates to:
 - the video sites themselves,
 - Anthropic or DeepL, and only with subtitle text you asked to translate,
 - AniList, AniSkip and Anime Skip, and only the anime title and episode number, on sites where opening skipping is on.

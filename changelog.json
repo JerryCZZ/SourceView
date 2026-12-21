@@ -5,7 +5,7 @@
       "cs": [
         "**Co je nového** přímo v rozšíření: stačí kliknout na číslo verze dole v okně rozšíření.",
         "Po aktualizaci na novinky upozorní tečka u čísla verze.",
-        "**Chrome, Edge a Brave:** okno rozšíření upozorní, když vyjde nová verze, a nabídne její stažení."
+        "**Chrome, Edge a Brave:** okno rozšíření upozorní, když vyjde nová verze a nabídne její stažení."
       ],
       "en": [
         "**What's new** right in the extension: just click the version number at the bottom of the extension window.",
@@ -29,13 +29,11 @@
       "cs": [
         "U přepínače „Úseky na časové ose“ si vyberete, které úseky se na časové ose ukážou: intro, rekapitulace, závěr a upoutávka.",
         "Nové ikony u barvy zvýraznění a u klíčů.",
-        "V angličtině se u anime místo „Intro“ píše „Opening“.",
         "Po změně jazyka už kolem šipky Zpět nezůstává rámeček."
       ],
       "en": [
         "Under the “Parts on the timeline” switch you choose which parts show on the timeline: opening, recap, ending and preview.",
         "New icons for the accent color and for keys.",
-        "English texts now say “Opening” instead of “Intro” for anime.",
         "After changing the language, the Back arrow no longer keeps an outline."
       ]
     },

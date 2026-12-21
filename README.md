@@ -161,6 +161,6 @@ Claude is a trademark of Anthropic. DeepL is a trademark of DeepL SE. SourceView
 
 Copyright (C) 2026 JerryCZZ
 
-SourceView is free software: you can redistribute it and/or modify it under the terms of the GNU General Public License as published by the Free Software Foundation, either version 3 of the License, or (at your option) any later version. It comes with no warranty. See [LICENSE](LICENSE) for the full text.
+SourceView is free software: you can redistribute it and/or modify it under the terms of the GNU General Public License as published by the Free Software Foundation, either version 3 of the License, or any later version. It comes with no warranty. See [LICENSE](LICENSE) for the full text.
 
 hls.js and dash.js in the `lib` folder keep their own licenses (Apache 2.0 and BSD 3-Clause).

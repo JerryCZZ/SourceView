@@ -140,7 +140,7 @@ The **Keys and IDs** section in the extension's help (the **?** button) walks th
 
 There's no SourceView server and nothing is collected. Settings, saved positions, translations and API keys stay in your browser.
 
-The extension only talks to:
+The extension only communicates to:
 - the video sites themselves,
 - Anthropic or DeepL, and only with subtitle text you asked to translate,
 - AniList, AniSkip and Anime Skip, and only the anime title and episode number, on sites where opening skipping is on.
@@ -156,3 +156,11 @@ SourceView plays only what the page already loads. It doesn't download or host a
 The video in the screenshots is [Sintel](https://durian.blender.org), © copyright Blender Foundation, licensed under [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/). The subtitles in the screenshots are made up for the demo.
 
 Claude is a trademark of Anthropic. DeepL is a trademark of DeepL SE. SourceView isn't affiliated with either.
+
+## License
+
+Copyright (C) 2026 JerryCZZ
+
+SourceView is free software: you can redistribute it and/or modify it under the terms of the GNU General Public License as published by the Free Software Foundation, either version 3 of the License, or any later version. It comes with no warranty. See [LICENSE](LICENSE) for the full text.
+
+hls.js and dash.js in the `lib` folder keep their own licenses (Apache 2.0 and BSD 3-Clause).

@@ -1,6 +1,19 @@
 {
   "versions": [
     {
+      "version": "2.56.3",
+      "cs": [
+        "**Posouvání po snímcích:** čárka a tečka na klávesnici posunou video o jeden snímek zpět nebo vpřed.",
+        "**Titulky klávesou C:** jedním stiskem je zapnete nebo vypnete. Když jsou zapnuté, je tlačítko titulků v liště podtržené.",
+        "**Jasnější pokračování:** místo tlačítka přehrát je teď tlačítko „Pokračovat od…“ a pod ním „Od začátku“. Když video pokračuje samo, nabídne na pár sekund začít od začátku."
+      ],
+      "en": [
+        "**Frame-by-frame stepping:** the comma and period keys move the video one frame back or forward.",
+        "**Subtitles with the C key:** one press turns them on or off. While they are on, the subtitles button in the bar is underlined.",
+        "**Clearer resuming:** the play button is now a “Continue from…” button with “From the start” below it. When a video continues on its own, it offers to start from the beginning for a few seconds."
+      ]
+    },
+    {
       "version": "2.56.0",
       "cs": [
         "**Co je nového** přímo v rozšíření: stačí kliknout na číslo verze dole v okně rozšíření.",

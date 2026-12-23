@@ -1,11 +1,44 @@
+
 <p align="center">
   <img src="docs/icon.png" width="84" alt="SourceView icon">
 </p>
 
+<p align="center">
+  <a href="https://github.com/JerryCZZ/SourceView/releases/latest">
+    <img src="https://img.shields.io/github/v/release/JerryCZZ/SourceView" alt="Latest Release">
+  </a>
+  <a href="https://github.com/JerryCZZ/SourceView/issues">
+    <img src="https://img.shields.io/github/issues/JerryCZZ/SourceView?style=flat" alt="Issues">
+  </a>
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/github/license/JerryCZZ/SourceView?style=flat">
+  <img src="https://img.shields.io/github/last-commit/JerryCZZ/SourceView?style=flat">
+</p>
 <h1 align="center">SourceView</h1>
 
 <p align="center">
-  Plays the video from any page in a proper player. No pop-up ads, no invisible click traps, and it remembers where you stopped.
+  <a href="https://github.com/JerryCZZ/SourceView/issues">Issue Report</a>
+  &nbsp;&nbsp;|&nbsp;&nbsp;
+  <a href="https://github.com/JerryCZZ/SourceView/issues">Feature Suggestion</a>
+</p>
+
+<p align="center">
+  For issue use <strong>BUG</strong> label and for feature suggestion use <strong>Feature suggestion</strong> label.
+</p>
+
+<a href="https://github.com/JerryCZZ/SourceView#installation">Installation</a> | <a href="https://github.com/JerryCZZ/SourceView#privacy">Privacy</a> | 
+
+<p align="center">
+  <a href="https://github.com/JerryCZZ/SourceView/releases/latest">
+    <img src="https://images.icon-icons.com/3053/PNG/512/google_chrome_macos_bigsur_icon_190133.png" width="62" alt="Chrome icon">
+  </a>
+  <a href="https://jerryczz.github.io/SourceView/sourceview-2.56.3.xpi">
+    <img src="https://images.icon-icons.com/3053/PNG/512/firefox_macos_bigsur_icon_190172.png" width="62" alt="Firefox icon">
+  </a>
+  <img src="https://images.icon-icons.com/3053/PNG/512/opera_macos_bigsur_icon_189868.png" width="62" alt="Opera icon">
+  <img src="https://images.icon-icons.com/3053/PNG/512/microsoft_edge_macos_bigsur_icon_189983.png" width="62" alt="Edge icon">
 </p>
 
 <p align="center">
@@ -83,13 +116,13 @@ It runs in Firefox and in Chromium browsers (Brave, Chrome, Edge). It doesn't wo
   </tr>
 </table>
 
-## Installing
+## Installation
 
 SourceView isn't in the Chrome Web Store or listed on addons.mozilla.org, so you install it from here.
 
 ### Firefox (140 or newer)
 
-Open [sourceview-2.55.2.xpi](https://jerryczz.github.io/SourceView/sourceview-2.55.2.xpi) in Firefox and confirm the installation. The file is signed by Mozilla.
+Open [sourceview-2.55.2.xpi](https://jerryczz.github.io/SourceView/sourceview-2.56.3.xpi) in Firefox and confirm the installation. The file is signed by Mozilla.
 
 After that, Firefox updates SourceView by itself, usually within a day of a new version. To check right away, go to `about:addons`, click the gear and choose **Check for Updates**.
 

@@ -122,6 +122,8 @@ It runs in Firefox and in Chromium browsers (Brave, Chrome, Edge). It doesn't wo
 
 - Skipping will no longer be limited to anime and will expand to TV shows / movies
 
+- Publishing extension for Firefox, Opera and Edge
+
 ## Installation
 
 SourceView isn't in the Chrome Web Store or listed on addons.mozilla.org, so you install it from here.

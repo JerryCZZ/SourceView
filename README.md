@@ -28,7 +28,7 @@
   For issue use <strong>BUG</strong> label and for feature suggestion use <strong>Feature suggestion</strong> label.
 </p>
 
-<a href="https://github.com/JerryCZZ/SourceView#installation">Installation</a> | <a href="https://github.com/JerryCZZ/SourceView#privacy">Privacy</a> | 
+<a href ="https://github.com/JerryCZZ/SourceView#work-in-progress">WIP</a> | <a href="https://github.com/JerryCZZ/SourceView#installation">Installation</a> | <a href="https://github.com/JerryCZZ/SourceView#privacy">Privacy</a> | 
 
 <p align="center">
   <a href="https://github.com/JerryCZZ/SourceView/releases/latest">
@@ -115,6 +115,12 @@ It runs in Firefox and in Chromium browsers (Brave, Chrome, Edge). It doesn't wo
     <td align="center"><sub>Accent color and opening skipping</sub></td>
   </tr>
 </table>
+
+## Work in progress:
+
+- Reworking the system for skipping intros, outros, etc
+
+- Skipping will no longer be limited to anime and will expand to TV shows / movies
 
 ## Installation
 
